@@ -326,7 +326,7 @@ const App = () => {
               </p>
               <p className="mb-0 text-white-70">
                 <i className="bi bi-calendar text-primary me-2"></i>
-                2022 - Sekarang (Semester 5)
+                2023 - Sekarang (Semester 5)
               </p>
             </div>
             <div className="col-md-3 text-center text-md-end">
